@@ -27,8 +27,8 @@ This project provides API endpoints for **user registration**, as well as **CRUD
 1.  Clone the repository:
 
     ``` bash
-    git clone https://github.com/yourusername/laravel-api-project.git
-    cd laravel-api-project
+    git clone https://github.com/haloekades/laravel_patient.git
+    cd laravel_patient
     ```
 
 2.  Install dependencies:
